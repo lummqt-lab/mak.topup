@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+  }
+  
+  body {
+    background: #0f172a;
+    color: white;
+  }
+  
+  /* NAV */
+  nav {
+    text-align: center;
+    padding: 15px;
+    background: #020617;
+    font-weight: bold;
+  }
+  
+  /* HERO */
+  .hero {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(135deg, #3b82f6, #9333ea);
+  }
+  
+  /* GRID 3 KOLOM HP */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* selalu 3 kolom */
+    gap: 8px;
+    padding: 10px;
+  }
+  
+  /* CARD */
+  .card {
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 140px; /* kunci biar semua sama */
+    transition: 0.3s;
+  }
+  
+  .card img {
+    width: 100%;
+    height: 80px;
+    object-fit: cover;
+  }
+  
+  .card h3 {
+    font-size: 12px;
+    margin: 5px 0;
+  }
+  
+  /* BUTTON */
+  .card a {
+    display: inline-block;
+    margin-bottom: 10px;
+    padding: 6px 10px;
+    font-size: 12px;
+    background: #25d366;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+  }
+  
+  /* HOVER */
+  .card:hover {
+    transform: translateY(-4px);
+  }
+  
+  /* FOOTER */
+  footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+  }
+  
+  /* SOSMED */
+  .sosmed {
+    margin-top: 10px;
+  }
+  
+  .sosmed a {
+    margin: 0 8px;
+    text-decoration: none;
+    color: #3b82f6;
+    font-size: 14px;
+  }
+  
+  /* TABLET */
+  @media (min-width: 600px) {
+    .grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+  
+  /* LAPTOP */
+  @media (min-width: 992px) {
+    .grid {
+      grid-template-columns: repeat(5, 1fr);
+    }
+  }

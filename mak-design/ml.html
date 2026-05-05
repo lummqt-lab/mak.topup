@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Topup Mobile Legends</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>Mobile Legends</nav>
+
+<section class="detail">
+
+  <h2>Masukkan Data</h2>
+
+  <input type="text" id="userId" placeholder="Masukkan User ID">
+  <input type="text" id="server" placeholder="Server">
+
+  <h2>Pilih Nominal</h2>
+
+  <div class="nominal">
+    <button onclick="pilihNominal('86 Diamond - 20K')">86 DM - 20K</button>
+    <button onclick="pilihNominal('172 Diamond - 40K')">172 DM - 40K</button>
+    <button onclick="pilihNominal('257 Diamond - 60K')">257 DM - 60K</button>
+  </div>
+
+  <button class="btn-wa" onclick="kirimWA()">Beli Sekarang</button>
+
+</section>
+
+<script>
+let nominalDipilih = "";
+
+function pilihNominal(nominal) {
+  nominalDipilih = nominal;
+  alert("Dipilih: " + nominal);
+}
+
+function kirimWA() {
+  let id = document.getElementById("userId").value;
+  let server = document.getElementById("server").value;
+
+  if (!id || !server || !nominalDipilih) {
+    alert("Lengkapi data dulu!");
+    return;
+  }
+
+  let pesan = `Permisi min, saya mau topup Mobile Legends
+
+ID: ${id}
+Server: ${server}
+Nominal: ${nominalDipilih}`;
+
+  let url = "https://wa.me/628XXXXXXXXXX?text=" + encodeURIComponent(pesan);
+
+  window.open(url, "_blank");
+}
+</script>
+
+</body>
+</html> 
